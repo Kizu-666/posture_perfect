@@ -1,0 +1,207 @@
+/* ==============================
+   RESET / GLOBAL STYLES
+   ============================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f3ee; /* Parchment */
+    color: #463f3a; /* Taupe */
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* ==============================
+   NAVBAR
+   ============================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #f4f3ee; /* light and minimal */
+    position: sticky;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #463f3a;
+    white-space: nowrap;
+}
+.nav-links {
+    display: flex;
+}
+.nav-links a,
+.nav-links button {
+    text-decoration: none;
+    font-weight: 600;
+    color: #463f3a;
+    margin-left: 25px;
+    transition: color 0.3s ease;
+    border: none;
+    background-color: transparent;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.nav-links a:hover,
+.nav-links button:hover {
+    color: #e0afa0; /* Powder Blush accent */
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+.welcome {
+    background-color: #e0afa0;
+    color: #f4f3ee;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.welcome h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+.primary-btn {
+    background-color: #463f3a;
+    color: #f4f3ee;
+    border: none;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: #f4f3ee;
+    color: #463f3a;
+}
+
+/* =========================
+   DASHBOARD CARDS GRID
+========================= */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* =========================
+   DASHBOARD CARD
+========================= */
+.dashboard-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.dashboard-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #463f3a;
+}
+
+/* =========================
+   CARD LIST
+========================= */
+.card-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card-list li {
+    background-color: #f4f3ee;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #463f3a;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .welcome {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .welcome h1 {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar .logo {
+        font-size: 1.2rem;
+    }
+
+    .nav-links a {
+        margin-left: 15px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-end;
+        margin-top: 8px;
+    }
+
+    .nav-links a {
+        margin-left: 12px;
+        font-size: 0.95rem;
+    }
+
+    .navbar .logo {
+        font-size: 1.15rem;
+    }
+}

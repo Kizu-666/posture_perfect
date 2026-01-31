@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f3ee; /* Parchment */
+    color: #463f3a; /* Taupe */
+    padding-bottom: 50px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #f4f3ee;
+    width: 100%;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #463f3a;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links button{
+    text-decoration: none;
+    width: 70px;
+    font-weight: 600;
+    color: #463f3a;
+    margin-left: 25px;
+    transition: color 0.3s ease;
+    border: none;
+    background-color: transparent;
+    font-size: 1.1rem;
+}
+.nav-links button:hover {
+    color: #e0afa0; /* Powder Blush accent */
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 80px 20px;
+}
+.hero h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 1.2rem;
+    color: #8a817c; /* Grey Olive */
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+.cta-btn {
+    padding: 12px 30px;
+    font-weight: 600;
+    border: 2px solid #463f3a;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #463f3a;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.cta-btn:hover {
+    background-color: #463f3a;
+    color: #f4f3ee;
+}
+
+.hero img {
+    margin-top: 40px;
+    max-width: 350px;
+    border-radius: 12px;
+}
+
+/* Photo Steps Section */
+.photo-steps h2 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 40px;
+    font-size: 3rem;
+}
+
+.steps-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.step-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    max-width: 220px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.step-card img {
+    border-radius: 5px;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #463f3a; /* Taupe */
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 0.95rem;
+    color: #8a817c; /* Grey Olive */
+    line-height: 1.4;
+}
+
+/* Modal Overlay */
+.modal {
+    display: none; /* hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Box */
+.modal-content {
+    background-color: #f4f3ee; /* Parchment */
+    padding: 30px 40px;
+    border-radius: 16px;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Forms */
+.auth-form input {
+    width: 100%;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #8a817c;
+}
+
+.auth-form select {
+    width: 100%;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #8a817c;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+
+/* Buttons */
+.modal-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #463f3a;
+    color: #f4f3ee;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal-btn:hover {
+    background-color: #bcb8b1;
+    color: #463f3a;
+}
+
+/* Guest Button */
+.modal-btn.guest {
+    background-color: transparent;
+    border: 2px solid #8a817c;
+    color: #8a817c;
+    margin-top: 15px;
+}
+
+.modal-btn.guest:hover {
+    background-color: #8a817c;
+    color: #f4f3ee;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero img {
+        max-width: 80%;
+    }
+    .steps-list {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar .logo {
+        font-size: 1.2rem;
+    }
+
+    .nav-links a {
+        margin-left: 15px;
+        font-size: 1rem;
+    }
+}

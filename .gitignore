@@ -1,0 +1,13 @@
+# PHP / XAMPP
+/vendor/
+/node_modules/
+/.env
+
+# Uploads (user-generated)
+uploads/
+static/uploads/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
